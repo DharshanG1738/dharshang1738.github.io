@@ -116,6 +116,14 @@ nav a {
   border: 2px solid #40916c;
   margin-right: 8px;
 }
+footer {
+  text-align: center;
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 2px solid #40916c;
+  color: #1b4332;
+  font-size: 0.9rem;
+}
 
 nav a:hover {
   background-color: #40916c;
