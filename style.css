@@ -102,3 +102,22 @@ a:hover {
   font-size: 0.9rem;
   font-weight: 600;
 }
+html {
+  scroll-behavior: smooth;
+}
+
+nav {
+  margin-bottom: 30px;
+}
+
+nav a {
+  background-color: transparent;
+  color: #1b4332;
+  border: 2px solid #40916c;
+  margin-right: 8px;
+}
+
+nav a:hover {
+  background-color: #40916c;
+  color: white;
+}
