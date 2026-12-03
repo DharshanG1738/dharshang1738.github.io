@@ -63,28 +63,28 @@ header h1 {
   opacity: 0.9;
 }
 body {
-  background-color: #eef2f7;
+  background-color: #f1f7f3;
 }
 
 header {
-  background: linear-gradient(135deg, #0f2c4c, #0e7c86);
+  background: linear-gradient(135deg, #1b4332, #40916c);
 }
 
 h2 {
-  color: #0f2c4c;
-  border-bottom: 3px solid #0e7c86;
+  color: #1b4332;
+  border-bottom: 3px solid #40916c;
 }
 
 a {
-  background-color: #0e7c86;
+  background-color: #2d6a4f;
 }
 
 a:hover {
-  background-color: #0a5d65;
+  background-color: #1b4332;
 }
 
 .project {
-  border-left: 5px solid #0e7c86;
+  border-left: 5px solid #40916c;
   transition: transform 0.2s, box-shadow 0.2s;
 }
 
