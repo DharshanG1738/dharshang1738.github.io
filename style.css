@@ -92,3 +92,13 @@ a:hover {
   transform: translateY(-4px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
+.skills span {
+  display: inline-block;
+  background-color: #d8f3dc;
+  color: #1b4332;
+  padding: 6px 14px;
+  margin: 0 8px 8px 0;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
